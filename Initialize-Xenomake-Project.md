@@ -17,7 +17,7 @@ Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/g
 **--human_annotation:** Human Genome Annotation File in gtf format<br>
 ### Optional Flags:
 Including optional flags for indices will skip parts in the pipeline such as *STAR --runMode CreateIndex* and *xengsort index*<br>
-These two rules can be time costly and if these files are already generated, it doesn't need to be done again. <br>
+These two rules can be time costly and if these files are already generated, it doesn't need to be done again. <br> <br>
 **--human_index:** STAR index directory for human genome reference<br>
 **--mouse_index:** STAR index directory for mouse genome reference<br>
 **--xengsort_index:** Xengsort Index output to be used in xengsort classify step
