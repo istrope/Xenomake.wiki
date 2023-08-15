@@ -76,4 +76,4 @@ python scripts/config.py \
 ```
 
 ### Example config.yaml file
-![yaml.png](:/6ded2317021d44af801d0a37c0831f6e)
+![alt text](https://github.com/Biivy/xenomake/blob/main/yaml.png)
