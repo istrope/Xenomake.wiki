@@ -41,6 +41,6 @@ However, you can specify the absolute path to your install with the **--picard**
   
 ## Run Pipeline
 ```
-snakemake -s <snakemake_filedir>/xenomake.smk --configfile config.yaml --cores <n_cores>
+snakemake -s snakemake/Expression.smk --cores <n_cores>
 ```
 
