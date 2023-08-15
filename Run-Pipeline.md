@@ -1,6 +1,9 @@
 
 # Run Snakemake Pipeline
 ```
+# Dry Run
+snakemake -s snakemake/Expression.smk -n --cores 4
+# Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
 snakemake -s snakemake/Expression.smk --cores <n_threads> --keep-going
 ```
 
