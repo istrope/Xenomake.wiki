@@ -1,0 +1,79 @@
+
+# Initialize Xenomake Project
+
+## Add Species Information:
+This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
+### Description
+species_parser.py links all inputs in a new directory structure that is then easily referenced by snakemake
+### Dataset Locations
+We have included Genome Assemblies/Annotations, STAR index files, and Xengsort index files at 
+Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/genome/ 
+
+
+### Required Flags: 
+**--mouse_ref:** Mouse Reference Assembly in fasta format
+**--human_ref:** Human Reference Assembly in fasta format
+**--mouse_annotation:** Mouse Genome Annotation File in gtf format
+**--human_annotation:** Human Genome Annotation File in gtf format
+### Optional Flags:
+Including optional flags for indices will skip parts in the pipeline such as *STAR --runMode CreateIndex* and *xengsort index*. 
+These two rules can be time costly and if these files are already generated, it doesn't need to be done again. <br>
+**--human_index:** STAR index directory for human genome reference
+**--mouse_index:** STAR index directory for mouse genome reference
+**--xengsort_index:** Xengsort Index output to be used in xengsort classify step
+### Command Line Implementation:
+```
+# Print Help Function Call
+python scripts/species_parser.py --help
+
+# Create species folder 
+python scripts/species_parser.py \
+--mouse_ref <mouse_reference_assembly.fa> \
+--human_ref <human_reference_assemble.fa> \
+--mouse_annotation <mouse_annotation.gtf> \
+--human_annotaion <human_annotation.gtf> \
+```
+### Output Directory Structure
+├─ species
+│   ├── xengsort_index/
+**│   ├── human**
+│   │   ├── genome.fa
+│   │   ├── annotation.gtf
+│   │   ├── star_index/
+**│   ├── mouse**
+│   │   ├── genome.fa
+│   │   ├── annotation.gtf
+│   │   ├── star_index/
+
+## Create Configuration File:
+This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
+### Description
+config.py generates a .yaml file that is referenced by snakemake that defines locations of inputs, dependencies,
+### Required Flags:
+**--r1:** paired end read in fastq format
+**--r2:** second paired end read
+**--outdir:** name of project directory where output file will be written
+**--sample:** name of sample to prepend filenames
+
+### Optional Flags:
+**--threads**: number of cores to use
+**--picard**: path to user preferred picard.jar tool
+**--dropseq_tools**: path to user preferred download of dropseq tools directory
+Default location included in <xenomake_dir>/tools
+*Tool Availability*: https://github.com/broadinstitute/Drop-seq and https://broadinstitute.github.io/picard/
+#### Command Line Implementation:
+```
+# Print Help Function Call
+python scripts/config.py --help
+
+# Create config.yaml 
+python scripts/config.py \
+--r1 <sample_R1.fastq.gz> \
+--r2 <sample_R2.fastq.gz> \
+--outdir <dir_name> \
+--sample <sample_name> \
+--threads <n_threads>
+```
+
+### Example config.yaml file
+![yaml.png](:/6ded2317021d44af801d0a37c0831f6e)
