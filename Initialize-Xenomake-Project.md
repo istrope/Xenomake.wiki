@@ -11,15 +11,15 @@ Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/g
 
 
 ### Required Flags: 
-**--mouse_ref:** Mouse Reference Assembly in fasta format
-**--human_ref:** Human Reference Assembly in fasta format
-**--mouse_annotation:** Mouse Genome Annotation File in gtf format
-**--human_annotation:** Human Genome Annotation File in gtf format
+**--mouse_ref:** Mouse Reference Assembly in fasta format<br>
+**--human_ref:** Human Reference Assembly in fasta format<br>
+**--mouse_annotation:** Mouse Genome Annotation File in gtf format<br>
+**--human_annotation:** Human Genome Annotation File in gtf format<br>
 ### Optional Flags:
-Including optional flags for indices will skip parts in the pipeline such as *STAR --runMode CreateIndex* and *xengsort index*. 
+Including optional flags for indices will skip parts in the pipeline such as *STAR --runMode CreateIndex* and *xengsort index*<br>
 These two rules can be time costly and if these files are already generated, it doesn't need to be done again. <br>
-**--human_index:** STAR index directory for human genome reference
-**--mouse_index:** STAR index directory for mouse genome reference
+**--human_index:** STAR index directory for human genome reference<br>
+**--mouse_index:** STAR index directory for mouse genome reference<br>
 **--xengsort_index:** Xengsort Index output to be used in xengsort classify step
 ### Command Line Implementation:
 ```
@@ -34,16 +34,16 @@ python scripts/species_parser.py \
 --human_annotaion <human_annotation.gtf> \
 ```
 ### Output Directory Structure
-├─ species
-│   ├── xengsort_index/
-**│   ├── human**
-│   │   ├── genome.fa
-│   │   ├── annotation.gtf
-│   │   ├── star_index/
-**│   ├── mouse**
-│   │   ├── genome.fa
-│   │   ├── annotation.gtf
-│   │   ├── star_index/
+├─ species<br>
+│   ├── xengsort_index/<br>
+**│   ├── human**<br>
+│   │   ├── genome.fa<br>
+│   │   ├── annotation.gtf<br>
+│   │   ├── star_index/<br>
+**│   ├── mouse**<br>
+│   │   ├── genome.fa<br>
+│   │   ├── annotation.gtf<br>
+│   │   ├── star_index/<br>
 
 ## Create Configuration File:
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
@@ -56,10 +56,10 @@ config.py generates a .yaml file that is referenced by snakemake that defines lo
 **--sample:** name of sample to prepend filenames
 
 ### Optional Flags:
-**--threads**: number of cores to use
-**--picard**: path to user preferred picard.jar tool
-**--dropseq_tools**: path to user preferred download of dropseq tools directory
-Default location included in <xenomake_dir>/tools
+**--threads**: number of cores to use<br>
+**--picard**: path to user preferred picard.jar tool<br>
+**--dropseq_tools**: path to user preferred download of dropseq tools directory<br>
+Default location included in <xenomake_dir>/tools<br>
 *Tool Availability*: https://github.com/broadinstitute/Drop-seq and https://broadinstitute.github.io/picard/
 #### Command Line Implementation:
 ```
