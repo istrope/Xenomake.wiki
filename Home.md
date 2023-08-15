@@ -41,6 +41,6 @@ However, you can specify the absolute path to your install with the **--picard**
   
 ## Run Pipeline
 ```
-snakemake -s snakemake/Expression.smk --cores <n_cores>
+snakemake -s <install_dir>/snakemake/Expression.smk --cores <n_cores>
 ```
 
