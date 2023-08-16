@@ -6,7 +6,7 @@ This is a **REQUIRED** step to initialize your implementation of the xenomake pi
 ### Description
 species_parser.py links all inputs in a new directory structure that is then easily referenced by snakemake
 ### Dataset Locations
-We have included Genome Assemblies/Annotations, STAR index files, and Xengsort index files at 
+We have included Genome Assemblies/Annotations, STAR index files, and Xengsort index files at <br> 
 Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/genome/ 
 
 
