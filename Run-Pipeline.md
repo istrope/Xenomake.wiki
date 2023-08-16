@@ -1,6 +1,7 @@
 
 # Run Snakemake Pipeline
 Read the Project Setup (https://github.com/Biivy/xenomake/wiki/Project-Setup) before trying to run the pipeline
+### Snakemake Usage
 ```
 # Dry Run
 snakemake -s snakemake/Expression.smk -n --cores 4
