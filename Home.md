@@ -6,11 +6,8 @@ Welcome to the Xenomake Wiki! <br>
 
 # Wiki Overview
 * Installation: https://github.com/Biivy/xenomake/wiki/Installation <br>
-* Project Setup https://github.com/Biivy/xenomake/wiki/Project-Seutp
-* Pipeline Execution and Output: 
+* Project Setup https://github.com/Biivy/xenomake/wiki/Project-Setup <br>
+* Pipeline Execution and Output: https://github.com/Biivy/xenomake/wiki/Run-Pipeline
 
 # Citation
 Still to come
-
-
-Navigate the Wiki Pages to Review Installation, Initialize a Project, and Run Snakemake Pipeline
