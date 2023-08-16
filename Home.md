@@ -5,9 +5,9 @@ Welcome to the Xenomake Wiki! <br>
 * Get an understanding of xenograft sorting tool: https://almob.biomedcentral.com/articles/10.1186/s13015-021-00181-w <br>
 
 # Wiki Overview
-* Installation
-* Project Setup
-* Pipeline Execution and Output
+* Installation: https://github.com/Biivy/xenomake/wiki/Installation <br>
+* Project Setup https://github.com/Biivy/xenomake/wiki/Project-Seutp
+* Pipeline Execution and Output: 
 
 # Citation
 Still to come
