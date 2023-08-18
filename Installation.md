@@ -21,7 +21,7 @@ conda activate xenomake
 # initialize r-base
 R 
 # Install R packages
-install.packages(c('BiocManager','Matrix','data.table','R.utils'))
+install.packages(c('BiocManager','Matrix','data.table','R.utils','optparse'))
 BiocManager::install(c('rhdf5','AnnotationDbi','org.Hs.eg.db','org.Mm.eg.db'))
 ```
 ## Install Xengsort for Xenograft Read Sorting
