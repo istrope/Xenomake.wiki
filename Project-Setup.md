@@ -50,9 +50,9 @@ This is a **REQUIRED** step to initialize your implementation of the xenomake pi
 ### Description
 config.py generates a .yaml file that is referenced by snakemake that defines locations of inputs, dependencies,
 ### Required Flags:
-**--r1:** paired end read in fastq format
-**--r2:** second paired end read
-**--outdir:** name of project directory where output file will be written
+**--r1:** paired end read in fastq format <br>
+**--r2:** second paired end read <br>
+**--outdir:** name of project directory where output file will be written <br>
 **--sample:** name of sample to prepend filenames
 
 ### Optional Flags:
