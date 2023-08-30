@@ -2,9 +2,9 @@
 
 ## Download Scripts
 ```
-git clone https://github.com/Biivy/xenomake
+git clone https://github.com/Biivy/Xenomake
 # Move into repository
-cd xenomake
+cd Xenomake
 ```
 
 ## Create conda environment and build dependencies
