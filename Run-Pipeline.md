@@ -41,9 +41,18 @@ snakemake -s snakemake/Expression.smk --cores <n_threads> --keep-going
 │   │   │   ├── neither.fq <br>
 │   │   │   ├── xengsort.log <br>
 **│   ├── mapping** <br>
-│   │   │   ├── *STAR log files* <br>
+│   │   │   ├── *STAR * <br>
 │   │   │   ├── *STAR tmp directories* <br>
+**│   ├── logs** <br>
+│   │   │   ├── *Tagging and trimming logs*
+│   │   │   ├── *STAR log files*
+│   │   │   ├── *BAM subsetting logs*
+│   │   │   ├── *Xengsort log*
+│   │   │   ├── *Multi-map filtering logs*
+**│   ├── *qc* <br>
+│   │   │   ├── *Xengsort summary files*
+│   │   │   ├── *STAR summary files*
+│   │   │   ├── *Dataset qc plots*
 **│   ├── preprocessing** <br>
-│   │   │   ├── unaligned.bam <br>
 │   │   │   ├── unaligned_bc_umi_tagged.bam <br>
 │   │   │   ├── *tagging and trimming summary files*
