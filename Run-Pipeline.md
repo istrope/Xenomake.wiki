@@ -25,8 +25,6 @@ snakemake -s snakemake/Expression.smk --cores <n_threads> --keep-going
 │   │   ├── mouse_final.bam<br>
 **│   │   ├── final**<br>
 │   │   │   ├── tissue_positions_list.csv<br>
-│   │   │   ├── human.dge_summary<br>
-│   │   │   ├── mouse.dge_summary <br>
 │   │   │   ├── {sample}_human_counts.tsv.gz  <br>
 │   │   │   ├── {sample}_mouse_counts.tsv.gz <br>
 │   │   │   ├── {sample}_human.h5ad <br>
@@ -34,25 +32,24 @@ snakemake -s snakemake/Expression.smk --cores <n_threads> --keep-going
 │   │   │   ├── {sample}_human.hdf5 <br>
 │   │   │   ├── {sample}_mouse.hdf5 <br>
 **│   ├── xengsort** <br>
-│   │   │   ├── ambiguous.fq <br>
-│   │   │   ├── both.fq <br>
-│   │   │   ├── graft.fq <br>
-│   │   │   ├── host.fq <br>
-│   │   │   ├── neither.fq <br>
-│   │   │   ├── xengsort.log <br>
+│   │   │   ├── ambiguous.fq.gz <br>
+│   │   │   ├── both.fq.gz <br>
+│   │   │   ├── graft.fq.gz <br>
+│   │   │   ├── host.fq.gz <br>
+│   │   │   ├── neither.fq.gz <br>
 **│   ├── mapping** <br>
-│   │   │   ├── *STAR * <br>
-│   │   │   ├── *STAR tmp directories* <br>
+│   │   │   ├── *STAR aligned genomes* <br>
 **│   ├── logs** <br>
 │   │   │   ├── *Tagging and trimming logs*<br>
 │   │   │   ├── *STAR log files*<br>
 │   │   │   ├── *BAM subsetting logs*<br>
 │   │   │   ├── *Xengsort log*<br>
 │   │   │   ├── *Multi-map filtering logs*<br>
+│   │   │   ├── *Digital Gene Expression logs*<br>
 **│   ├── *qc* <br>
 │   │   │   ├── *Xengsort summary files*<br>
 │   │   │   ├── *STAR summary files*<br>
 │   │   │   ├── *Dataset qc plots*<br>
+│   │   │   ├── *Digital Gene Expression summary*<br>
 **│   ├── preprocessing** <br>
 │   │   │   ├── unaligned_bc_umi_tagged.bam <br>
-│   │   │   ├── *tagging and trimming summary files*
