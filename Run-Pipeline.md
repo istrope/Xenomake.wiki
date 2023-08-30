@@ -4,9 +4,9 @@ Read the Project Setup (https://github.com/Biivy/xenomake/wiki/Project-Setup) be
 ### Snakemake Usage
 ```
 # Dry Run
-snakemake -s snakemake/Expression.smk -n --cores 4
+snakemake -s <source_dir>/snakemake/main.smk -n --cores 4
 # Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
-snakemake -s snakemake/Expression.smk --cores <n_threads> --keep-going
+snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
 
 # Output
