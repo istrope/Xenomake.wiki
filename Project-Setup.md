@@ -27,7 +27,7 @@ These two rules can be time costly and if these files are already generated, it 
 python scripts/species_parser.py --help
 
 # Create species folder 
-python scripts/species_parser.py \
+python <reop_dir>/scripts/species_parser.py \
 --mouse_ref <mouse_reference_assembly.fa> \
 --human_ref <human_reference_assemble.fa> \
 --mouse_annotation <mouse_annotation.gtf> \
@@ -67,7 +67,7 @@ Default location included in <xenomake_dir>/tools<br>
 python scripts/config.py --help
 
 # Create config.yaml 
-python scripts/config.py \
+python <reop_dir>/scripts/config.py \
 --r1 <sample_R1.fastq.gz> \
 --r2 <sample_R2.fastq.gz> \
 --outdir <dir_name> \
