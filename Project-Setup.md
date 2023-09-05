@@ -50,6 +50,7 @@ This is a **REQUIRED** step to initialize your implementation of the xenomake pi
 ### Description
 config.py generates a .yaml file that is referenced by snakemake that defines locations of inputs, dependencies,
 ### Required Flags:
+**--repository**: path to cloned Xenomake Directory
 **--r1:** paired end read in fastq format <br>
 **--r2:** second paired end read <br>
 **--outdir:** name of project directory where output file will be written <br>
@@ -68,6 +69,7 @@ python scripts/config.py --help
 
 # Create config.yaml 
 python <reop_dir>/scripts/config.py \
+--repository <path_to_Xenomake_dir>
 --r1 <sample_R1.fastq.gz> \
 --r2 <sample_R2.fastq.gz> \
 --outdir <dir_name> \
