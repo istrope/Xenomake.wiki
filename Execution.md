@@ -31,17 +31,7 @@ python <reop_dir>/scripts/species_parser.py \
 --mouse_annotation <mouse_annotation.gtf> \
 --human_annotaion <human_annotation.gtf> \
 ```
-### Output Directory Structure
-├─ species<br>
-│   ├── xengsort_index/<br>
-**│   ├── human**<br>
-│   │   ├── genome.fa<br>
-│   │   ├── annotation.gtf<br>
-│   │   ├── star_index/<br>
-**│   ├── mouse**<br>
-│   │   ├── genome.fa<br>
-│   │   ├── annotation.gtf<br>
-│   │   ├── star_index/<br>
+
 
 ## Create Configuration File:
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
