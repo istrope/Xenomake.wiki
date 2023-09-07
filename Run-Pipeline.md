@@ -17,7 +17,7 @@ snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 **hdf5**: 10X genomics formatted output structure (can be used for downstream spatial processing)<br>
 **xengsort fastqs**: Xenograft sorted fastq files generated using xengsort toolkit<br>
 **unaligned_bc_umi_tagged.bam**: Unaligned bam file. Cell-barcode/UMI tagged and Adapter/PolyA trimmed using dropseq workflows<br>
-### Output Directory Structure
+### Directory Structure
 ├─ **OUTDIR** <br>
 **│   ├── sample**<br>
 │   │   ├── human_final.bam<br>
