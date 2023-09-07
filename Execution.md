@@ -65,11 +65,7 @@ python <reop_dir>/scripts/config.py \
 --threads <n_threads>
 ```
 
-### Example config.yaml file
-![alt text](https://github.com/Biivy/xenomake/blob/main/yaml.png)
-
 # Run Snakemake Pipeline
-Read the Project Setup (https://github.com/Biivy/xenomake/wiki/Project-Setup) before trying to run the pipeline
 ### Snakemake Usage
 ```
 # Dry Run
