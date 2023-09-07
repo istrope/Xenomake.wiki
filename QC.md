@@ -3,6 +3,10 @@
 ![Spatial Plots]
 
 ## Xengsort Metrics
+
+
+
+## STAR Metrics
                                  Started job on |       Aug 16 18:57:26
                              Started mapping on |       Aug 16 18:58:54
                                     Finished on |       Aug 16 19:04:22
@@ -40,9 +44,6 @@
                                   CHIMERIC READS:
                        Number of chimeric reads |       0
                             % of chimeric reads |       0.00%
-
-
-## STAR Metrics
 
 ## UMI Metrics
 Example of top 4 spots with highest expression
