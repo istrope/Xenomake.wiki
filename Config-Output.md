@@ -9,3 +9,4 @@ project "downsampled" initialized, proceed to snakemake execution
 ```
 
 ## Example Configuration File
+![config.yaml](https://github.com/istrope/Xenomake/blob/main/yaml.png)
