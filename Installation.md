@@ -18,7 +18,6 @@ conda activate xenomake
 see https://gitlab.com/genomeinformatics/xengsort for more information
 Dependencies for xengsort are included within the environment.yaml file
 ```
-conda activate xenomake #acivate environemnt
 git clone https://gitlab.com/genomeinformatics/xengsort.git
 cd xengsort  # the directory of the cloned repository
 conda activate xenomake   # activate conda environment if not done already
