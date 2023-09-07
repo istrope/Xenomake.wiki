@@ -2,7 +2,7 @@
 ### [Description](https://github.com/istrope/Xenomake/wiki)
 ### [Installation](https://github.com/istrope/Xenomake/wiki/Installation) 
 [Install Xenomake]
-[Optional: Install Dropseq/picard]
+[Optional: Install Dropseq/picard] <br>
 ### [Quickstart](https://github.com/istrope/Xenomake/wiki/Execution)
 
 # [Full Documentation](https://github.com/istrope/Xenomake/wiki/Execution)
