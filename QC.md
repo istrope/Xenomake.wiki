@@ -3,6 +3,44 @@
 ![Spatial Plots]
 
 ## Xengsort Metrics
+                                 Started job on |       Aug 16 18:57:26
+                             Started mapping on |       Aug 16 18:58:54
+                                    Finished on |       Aug 16 19:04:22
+       Mapping speed, Million of reads per hour |       968.48
+
+                          Number of input reads |       88239353
+                      Average input read length |       108
+                                    UNIQUE READS:
+                   Uniquely mapped reads number |       36755354
+                        Uniquely mapped reads % |       41.65%
+                          Average mapped length |       109.05
+                       Number of splices: Total |       7555478
+            Number of splices: Annotated (sjdb) |       7421066
+                       Number of splices: GT/AG |       7487922
+                       Number of splices: GC/AG |       23361
+                       Number of splices: AT/AC |       1030
+               Number of splices: Non-canonical |       43165
+                      Mismatch rate per base, % |       1.75%
+                         Deletion rate per base |       0.04%
+                        Deletion average length |       1.90
+                        Insertion rate per base |       0.04%
+                       Insertion average length |       1.89
+                             MULTI-MAPPING READS:
+        Number of reads mapped to multiple loci |       10085928
+             % of reads mapped to multiple loci |       11.43%
+        Number of reads mapped to too many loci |       768576
+             % of reads mapped to too many loci |       0.87%
+                                  UNMAPPED READS:
+  Number of reads unmapped: too many mismatches |       0
+       % of reads unmapped: too many mismatches |       0.00%
+            Number of reads unmapped: too short |       38624549
+                 % of reads unmapped: too short |       43.77%
+                Number of reads unmapped: other |       2004946
+                     % of reads unmapped: other |       2.27%
+                                  CHIMERIC READS:
+                       Number of chimeric reads |       0
+                            % of chimeric reads |       0.00%
+
 
 ## STAR Metrics
 
