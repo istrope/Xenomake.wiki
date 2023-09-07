@@ -15,7 +15,9 @@
 # Xenomake Outputs
 [Species Setup](https://github.com/istrope/Xenomake/wiki/Species-Output) <br>
 [Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output) <br>
-[Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output)
+[Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output) <br>
+[QC Plots] <br>
+[Snakemake Stdout]
 
 # Example
 [Test Dataset](https://github.com/istrope/Xenomake/wiki/Test)
