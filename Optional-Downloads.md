@@ -6,9 +6,11 @@ We have included Genome Assemblies/Annotations, STAR index files, and Xengsort i
 Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/genome/ 
 
 # Download Dropseq
-*Tool Availability*: https://github.com/broadinstitute/Drop-seq 
+Current version of Dropseq-tools is 2.5.3 and is present at <repo_dir>/tools/Dropseq-2.5.3/ <br>
+For updated versions check below 
+https://github.com/broadinstitute/Drop-seq 
 
 # Download Picard
 Currently, the provided picard.jar file is compatible with java installed in Xenomake conda environment. <br>
-
+If you choose to use your own picard executable, ensure compatibility with java
 https://broadinstitute.github.io/picard/
