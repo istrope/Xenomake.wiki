@@ -1,14 +1,3 @@
-
-# Run Snakemake Pipeline
-Read the Project Setup (https://github.com/Biivy/xenomake/wiki/Project-Setup) before trying to run the pipeline
-### Snakemake Usage
-```
-# Dry Run
-snakemake -s <source_dir>/snakemake/main.smk -n --cores 4
-# Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
-snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
-```
-
 # Output
 ### Files
 **final.bam:** Mapped, Sorted, Xenograft Processed alignments in bam format <br>
