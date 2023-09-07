@@ -13,10 +13,9 @@
 [Execute Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
 
 # Xenomake Outputs
-[Species Setup]
-[Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output)
+[Species Setup](https://github.com/istrope/Xenomake/wiki/Species-Output) <br>
+[Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output) <br>
 [Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output)
-[Output Directory Structures] 
 
 # Example
 [Test Dataset]
