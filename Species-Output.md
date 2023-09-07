@@ -2,7 +2,7 @@
 species directory successfully completed, keep project execution in the current directory
 
 ## Output Directory Structure
-├─ species <br>
+**├─ species** <br>
 │   ├── idx.hash <br>
 │   ├── idx.info <br>
 **│   ├── human** <br>
