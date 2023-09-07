@@ -2,7 +2,9 @@
 ### [Description](https://github.com/istrope/Xenomake/wiki)
 ### [Installation](https://github.com/istrope/Xenomake/wiki/Installation) 
 ### [Execution](https://github.com/istrope/Xenomake/wiki/Execution)
-
+[Initialize Project](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
+[Create Config File](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
+[Execute Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
 # Xenomake Outputs
 [Project Setup] 
 [Output Files]
