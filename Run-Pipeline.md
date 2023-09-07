@@ -47,7 +47,7 @@ snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 │   │   │   ├── *Xengsort log*<br>
 │   │   │   ├── *Multi-map filtering logs*<br>
 │   │   │   ├── *Digital Gene Expression logs*<br>
-**│   ├── *qc* <br>
+**│   ├── qc** <br>
 │   │   │   ├── *Xengsort summary files*<br>
 │   │   │   ├── *STAR summary files*<br>
 │   │   │   ├── *Dataset qc plots*<br>
