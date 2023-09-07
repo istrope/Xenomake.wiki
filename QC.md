@@ -7,6 +7,7 @@
 ## STAR Metrics
 
 ## UMI Metrics
+Example of top 4 spots with highest expression
 | CELL_BARCODE     | NUM_GENIC_READS | NUM_TRANSCRIPTS | NUM_GENES |
 |------------------|-----------------|-----------------|-----------|
 | CAGTTCCGCGGGTCGA | 429279          | 67931           | 9287      |
