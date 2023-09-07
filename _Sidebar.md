@@ -1,6 +1,5 @@
 # Xenomake Overview
-[Description](
-[Overview](https://github.com/istrope/Xenomake/wiki)
+[Description](https://github.com/istrope/Xenomake/wiki)
 [Installation](https://github.com/istrope/Xenomake/wiki/Installation)
 [Execution](https://github.com/istrope/Xenomake/wiki/Execution)
 
