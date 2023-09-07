@@ -34,7 +34,7 @@
              % of reads mapped to multiple loci |       11.43%
         Number of reads mapped to too many loci |       768576
              % of reads mapped to too many loci |       0.87%
-                                  UNMAPPED READS:
+                                  UNMAPPED READS|
   Number of reads unmapped: too many mismatches |       0
        % of reads unmapped: too many mismatches |       0.00%
             Number of reads unmapped: too short |       38624549
