@@ -14,7 +14,7 @@
 
 # Xenomake Outputs
 ### [Species Setup]
-### [Configuration] 
+### [Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output)
 ### [Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output)
 ### [Output Directory Structures] 
 
