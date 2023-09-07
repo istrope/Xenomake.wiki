@@ -39,6 +39,7 @@ snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 │   │   │   ├── neither.fq.gz <br>
 **│   ├── mapping** <br>
 │   │   │   ├── *STAR aligned genomes* <br>
+│   │   │   ├── *STAR Log Files*
 **│   ├── logs** <br>
 │   │   │   ├── *Tagging and trimming logs*<br>
 │   │   │   ├── *STAR log files*<br>
