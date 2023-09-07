@@ -36,7 +36,7 @@
 │   │   │   ├── *Xengsort log*<br>
 │   │   │   ├── *Multi-map filtering logs*<br>
 │   │   │   ├── *Digital Gene Expression logs*<br>
-**│   ├── *qc* <br>
+**│   ├── qc** <br>
 │   │   │   ├── *Xengsort summary files*<br>
 │   │   │   ├── *STAR summary files*<br>
 │   │   │   ├── *Dataset qc plots*<br>
