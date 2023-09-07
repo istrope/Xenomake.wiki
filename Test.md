@@ -1,4 +1,7 @@
-## Dataset
+## Intro
+if not performed already Follow Installation Instructions for Xenomake <br>
+Perform all subsequent steps within Xenomake Directory
+### Dataset
 Paired End Fastq Files Downsamples to 10,000 reads <br>
 Taken from Medulloblastoma Visium PDX Model: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01185-4 <br>
 Dataset Location: https://github.com/istrope/Xenomake/tree/1.1.2/test
@@ -15,7 +18,6 @@ conda activate xenomake
 ```
 ## Species Setup
 ```
-#move into Xenomake Directory (cd <repository)
 python scripts/species_parser.py \
 --human_ref ncbi_dataset/data/GCF_000001405.40/GCF_000001405.40_GRCh38.p14_genomic.fna \
 --human_annotation ncbi_dataset/data/GCF_000001405.40/genomic.gtf \
@@ -33,6 +35,7 @@ python scripts/config.py \
 --downstream False
 ```
 ## Run Pipeline
+Allow time for Xengsort Indexing and STAR indexing (This is the longest part)
 ```
 snakemake -s snakemake/main.smk --cores 8
 ```
