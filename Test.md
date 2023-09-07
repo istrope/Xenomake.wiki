@@ -3,7 +3,7 @@ Follow Installation Instructions for Xenomake if not done already <br>
 Perform all subsequent steps within Xenomake Directory
 ## Dataset
 Paired End Fastq Files Downsamples to 10,000 reads <br>
-Taken from Medulloblastoma Model: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01185-4 <br>
+Taken from: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01185-4 <br>
 ```
 #Download Dataset
 git clone https://github.com/istrope/Xenomake/tree/main/test
