@@ -1,6 +1,5 @@
 ## Scanpy QC Plots
 ![QC Metrics](https://github.com/istrope/Xenomake/blob/main/figures/scanpy_qc.png) <br>
-![Spatial Plots]
 
 ## Xengsort Metrics
 Counts number of reads partitioned to each file
