@@ -48,7 +48,12 @@ config.py generates a .yaml file that is referenced by snakemake that defines lo
 **--threads**: number of cores to use<br>
 **--picard**: path to user preferred picard.jar tool<br>
 **--dropseq_tools**: path to user preferred download of dropseq tools directory<br>
-Default location included in <xenomake_dir>/tools<br>
+**--downstream**: performs downstream processing using scanpy (default: True) <br>
+**--genic_only**: only uses UTR and Exonic reads for umi matrix (default: True) <br>
+**--mouse_assembly**: version of mouse genome used (default: mm10) <br>
+**--human_assembly**: version of human genome used (default: hg38) <br>
+**--barcode**: list of visium barcodes (default: visium v2) <br>
+**--ambiguous**: handle multimap from "both" and "ambiguous" output reads (default: True)
 
 #### Command Line Implementation:
 ```
