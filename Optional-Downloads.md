@@ -5,7 +5,7 @@ We have included Genome Assemblies/Annotations, STAR index files, and Xengsort i
 ### NCBI Genomes 
 Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/genome/ 
 
-# Download Dropseq (opitonal)
+# Download Dropseq (optional)
 Current version of Dropseq-tools is 2.5.3 and is present at <repo_dir>/tools/Dropseq-2.5.3/ <br>
 For updated versions check:
 https://github.com/broadinstitute/Drop-seq 
