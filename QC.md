@@ -1,5 +1,5 @@
 ## Scanpy QC Plots
-![QC Metrics]
+![QC Metrics](https://github.com/istrope/Xenomake/blob/1.1.2/figures/scanpy_qc.png) <br>
 ![Spatial Plots]
 
 ## Xengsort Metrics
