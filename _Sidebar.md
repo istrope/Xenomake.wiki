@@ -4,8 +4,8 @@
 [Install Xenomake](https://github.com/istrope/Xenomake/wiki/Installation) <br>
 [Download Genomes](https://github.com/istrope/Xenomake/wiki/Optional-Downloads#ncbi-genomes) <br>
 [Optional: Download Dropseq] <br>
-[Optional: Download Picard
-#[Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start)
+[Optional: Download Picard] <br> 
+# [Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start)
 
 # Full Documentation
 [Initialize Project](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
