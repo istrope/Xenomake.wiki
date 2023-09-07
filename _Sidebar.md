@@ -1,14 +1,20 @@
 # Xenomake Overview
 ### [Description](https://github.com/istrope/Xenomake/wiki)
 ### [Installation](https://github.com/istrope/Xenomake/wiki/Installation) 
-### [Execution](https://github.com/istrope/Xenomake/wiki/Execution)
+### [Quickstart](https://github.com/istrope/Xenomake/wiki/Execution)
 [Initialize Project](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
 [Create Config File](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
 [Execute Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
+
+# Script Explanations
+### [Species Setup]
+### [Configuration]
+
 # Xenomake Outputs
-[Project Setup] 
-[Output Files]
-[Output Directory Structures] 
+### [Species Setup]
+### [Configuration] 
+### [Pipeline Outputs]
+### [Output Directory Structures] 
 
 # Example
 [Test Dataset]
