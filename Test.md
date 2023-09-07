@@ -1,5 +1,5 @@
 ## Intro
-if not performed already Follow Installation Instructions for Xenomake <br>
+Follow Installation Instructions for Xenomake if not done already <br>
 Perform all subsequent steps within Xenomake Directory
 ### Dataset
 Paired End Fastq Files Downsamples to 10,000 reads <br>
