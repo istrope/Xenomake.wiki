@@ -16,7 +16,7 @@ snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 **h5ad**: Spatial Anndata object<br>
 **hdf5**: 10X genomics formatted output structure (can be used for downstream spatial processing)<br>
 **xengsort fastqs**: Xenograft sorted fastq files generated using xengsort toolkit<br>
-**unaligned_bc_umi_tagged.bam*.bam**: Unaligned bam file. Cell-barcode/UMI tagged and Adapter/PolyA trimmed using dropseq workflows<br>
+**unaligned_bc_umi_tagged.bam**: Unaligned bam file. Cell-barcode/UMI tagged and Adapter/PolyA trimmed using dropseq workflows<br>
 ### Output Directory Structure
 ├─ **OUTDIR** <br>
 **│   ├── sample**<br>
