@@ -3,7 +3,17 @@
 ![Spatial Plots]
 
 ## Xengsort Metrics
+Counts number of reads partitioned to each file
 
+| prefix | host    | graft    | ambiguous | both    | neither |
+|--------|---------|----------|-----------|---------|---------|
+| test   | 6652723 | 13654867 | 2603727   | 1297366 | 154218  |
+```
+## Running time statistics
+- Running time in seconds: 225.0 sec
+- Running time in minutes: 3.75 min
+- Done. [2023-08-17 16:19:49]
+```
 
 
 ## STAR Metrics
