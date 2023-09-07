@@ -4,12 +4,12 @@ species directory successfully completed, keep project execution in the current 
 ## Output Directory Structure
 ├─ species <br>
 │   ├── idx.hash <br>
-│   ├── idx.info #if provided optional xengsort index <br>
+│   ├── idx.info <br>
 **│   ├── human** <br>
 │   │   ├── genome.fa <br>
 │   │   ├── annotation.gtf <br>
-│   │   ├── star_index/ #if provided optional star index <br>
+│   │   ├── star_index/ <br>
 **│   ├── mouse** <br>
 │   │   ├── genome.fa <br>
 │   │   ├── annotation.gtf <br>
-│   │   ├── star_index/ #if provided optional star index
+│   │   ├── star_index/
