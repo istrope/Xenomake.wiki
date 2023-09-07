@@ -5,9 +5,7 @@
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
 ### Description
 species_parser.py links all inputs in a new directory structure that is then easily referenced by snakemake
-### Dataset Locations
-We have included Genome Assemblies/Annotations, STAR index files, and Xengsort index files at https://zenodo.org/record/8250705 <br> 
-Different assembly versions be found at: https://www.ncbi.nlm.nih.gov/datasets/genome/ 
+
 
 
 ### Required Flags: 
@@ -61,7 +59,7 @@ config.py generates a .yaml file that is referenced by snakemake that defines lo
 **--picard**: path to user preferred picard.jar tool<br>
 **--dropseq_tools**: path to user preferred download of dropseq tools directory<br>
 Default location included in <xenomake_dir>/tools<br>
-*Tool Availability*: https://github.com/broadinstitute/Drop-seq and https://broadinstitute.github.io/picard/
+
 #### Command Line Implementation:
 ```
 # Print Help Function Call
@@ -85,7 +83,7 @@ Read the Project Setup (https://github.com/Biivy/xenomake/wiki/Project-Setup) be
 ### Snakemake Usage
 ```
 # Dry Run
-snakemake -s <source_dir>/snakemake/main.smk -n --cores 4
+snakemake -s <source_dir>/snakemake/main.smk -n --cores 8
 # Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
 snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
