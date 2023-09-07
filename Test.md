@@ -5,6 +5,10 @@ Perform all subsequent steps within Xenomake Directory
 Paired End Fastq Files Downsamples to 10,000 reads <br>
 Taken from Medulloblastoma Visium PDX Model: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01185-4 <br>
 Dataset Location: https://github.com/istrope/Xenomake/tree/1.1.2/test
+```
+#Download Dataset
+git clone https://github.com/istrope/Xenomake/tree/main/test
+```
 ## Download Genomes
 ```
 wget https://zenodo.org/record/8326731/files/hg38_assembly.zip
