@@ -18,4 +18,4 @@
 [Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output)
 
 # Example
-[Test Dataset]
+[Test Dataset](https://github.com/istrope/Xenomake/wiki/Test)
