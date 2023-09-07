@@ -1,12 +1,12 @@
 # Xenomake Overview
-### [Description](https://github.com/istrope/Xenomake/wiki) <br>
-### [Installation](https://github.com/istrope/Xenomake/wiki/Installation) <br>
+### [Description](https://github.com/istrope/Xenomake/wiki)
+### [Installation](https://github.com/istrope/Xenomake/wiki/Installation) 
 ### [Execution](https://github.com/istrope/Xenomake/wiki/Execution)
 
 # Xenomake Outputs
-[Project Setup] <br>
-[Output Files] <br>
-[Output Directory Structures] <br>
+[Project Setup] 
+[Output Files]
+[Output Directory Structures] 
 
 # Example
 [Test Dataset]
