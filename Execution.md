@@ -69,7 +69,7 @@ python <reop_dir>/scripts/config.py \
 --sample <sample_name> \
 --threads <n_threads>
 ```
-
+Check Output: https://github.com/istrope/Xenomake/wiki/Config-Output
 # Run Snakemake Pipeline
 ## Snakemake
 Xenomake uses the Snakemake workflow management system to create reproducible and scalable data analyses <br>
