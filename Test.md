@@ -4,9 +4,11 @@ Perform all subsequent steps within Xenomake Directory
 ## Dataset
 Paired End Fastq Files Downsamples to 10,000 reads <br>
 Taken from: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01185-4 <br>
+### Download Dataset
 ```
-#Download Dataset
-git clone https://github.com/istrope/Xenomake/tree/main/test
+wget https://github.com/istrope/Xenomake/tree/main/test/sub1.fq
+wget https://github.com/istrope/Xenomake/tree/main/test/sub2.fq
+
 ```
 ## Download Genomes
 ```
