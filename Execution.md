@@ -77,7 +77,7 @@ To get an understanding of snakemake, please visit: https://snakemake.github.io/
 
 ## Dry Run
 It is recommended to first execute a dry-run with flag **-n**, Snakemake will only show the execution plan instead of performing steps. <br>
-Requirements: <br>
+### Requirements: <br>
 **-s**: snakemake file containing final target files <br>
 by default, snakemake searches for a Snakemake.smk file, but for Xenomake the target files are contained within main.smk <br>
 **-n**: Dry-Run showing the workflow <br>
