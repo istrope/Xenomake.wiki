@@ -89,6 +89,9 @@ snakemake -s <source_dir>/snakemake/main.smk -n --cores 8
 ```
 ## Execute Xenomake Workflow
 note: species directory and config.yaml need to be created from previous steps <br>
+### Flags
+**-s**: Snakemake target file <br>
+**--cores**: number of cores used for execution <br>
 **--keep-going**: Snakemake flag that will continue the workflow when possible if a single job fails but is not required for subsequent steps
 ```
 snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
