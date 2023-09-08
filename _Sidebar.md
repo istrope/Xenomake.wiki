@@ -17,7 +17,7 @@
 [Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output) <br>
 [Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output) <br>
 [QC Examples](https://github.com/istrope/Xenomake/wiki/QC) <br>
-[Snakemake Stdout]
+[Snakemake Stdout](https://github.com/istrope/Xenomake/wiki/Snakemake-Out)
 
 # Example
 [Test Dataset](https://github.com/istrope/Xenomake/wiki/Test)
