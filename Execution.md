@@ -71,10 +71,25 @@ python <reop_dir>/scripts/config.py \
 ```
 
 # Run Snakemake Pipeline
-### Snakemake Usage
+## Snakemake
+Xenomake uses the Snakemake workflow management system to create reproducible and scalable data analyses <br>
+To get an understanding of snakemake, please visit: https://snakemake.github.io/ <br>
+
+## Dry Run
+It is recommended to first execute a dry-run with flag **-n**, Snakemake will only show the execution plan instead of performing steps. <br>
+Requirements: <br>
+**-s**: snakemake file containing final target files <br>
+by default, snakemake searches for a Snakemake.smk file, but for Xenomake the target files are contained within main.smk <br>
+**-n**: Dry-Run showing the workflow <br>
+**--cores**: Number of cores to run Xenomake workflow with (**required**)
 ```
 # Dry Run
 snakemake -s <source_dir>/snakemake/main.smk -n --cores 8
-# Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
+```
+## Execute Xenomake Workflow
+note: species directory and config.yaml need to be created from previous steps
+**--keep-going**: Snakemake flag that will continue the workflow when possible if a single job fails but is not required for subsequent steps
+```
 snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
+Please check output structure and file summaries: 
