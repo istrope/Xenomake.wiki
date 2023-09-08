@@ -74,6 +74,7 @@ python <reop_dir>/scripts/config.py \
 ## Snakemake
 Xenomake uses the Snakemake workflow management system to create reproducible and scalable data analyses <br>
 To get an understanding of snakemake, please visit: https://snakemake.github.io/ <br>
+For additional information, read Snakemake's paper https://doi.org/10.12688/f1000research.29032.1
 
 ## Dry Run
 It is recommended to first execute a dry-run with flag **-n**, Snakemake will only show the execution plan instead of performing steps. <br>
