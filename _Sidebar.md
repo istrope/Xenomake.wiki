@@ -8,8 +8,8 @@
 # [Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start)
 
 # Full Documentation
-[Initialize Project](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
-[Create Config File](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
+[Species Setup](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
+[Project Configuration](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
 [Execute Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
 
 # Xenomake Outputs
