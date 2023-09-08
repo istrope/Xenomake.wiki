@@ -96,4 +96,4 @@ note: species directory and config.yaml need to be created from previous steps <
 ```
 snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
-Please check output structure and file summaries: 
+Please check output structure and file summaries: https://github.com/istrope/Xenomake/wiki/Pipeline-Output
