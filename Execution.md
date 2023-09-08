@@ -31,7 +31,7 @@ python <reop_dir>/scripts/species_parser.py \
 --mouse_annotation <mouse_annotation.gtf> \
 --human_annotaion <human_annotation.gtf> \
 ```
-
+Check Output Structure: https://github.com/istrope/Xenomake/wiki/Species-Output
 
 ## Create Configuration File:
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
