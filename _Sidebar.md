@@ -7,7 +7,7 @@
 [Optional: Download Picard](https://github.com/istrope/Xenomake/wiki/Picard) <br> 
 
 # Xenomake Execution
-[Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start)
+[Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start) <br>
 [Step 1: Species Setup](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
 [Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
 [Step 3: Execute Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
