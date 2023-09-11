@@ -12,4 +12,4 @@
 [Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Step-2:-Project-Configuration) <br>
 [Step 3: Run Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Step-3:-Run-Snakemake-Pipeline) <br>
 [QC Examples](https://github.com/istrope/Xenomake/wiki/QC) <br>
-[Test Dataset](https://github.com/istrope/Xenomake/wiki/Test)
+[Test Dataset](https://github.com/istrope/Xenomake/wiki/Test-Dataset)
