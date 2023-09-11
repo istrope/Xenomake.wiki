@@ -1,5 +1,5 @@
 # Xenomake
-Processing pipeline for Patient Derived Xenograft (PDX) Spatial Transcriptomics Datasets <br>
+Welcome to Xenomake! A Processing pipeline for Patient Derived Xenograft (PDX) Spatial Transcriptomics Datasets <br>
 ![Xenomake Workflow]
 ## Publication
 Xenomake: a pipeline for processing and sorting xenograft reads from spatial transcriptomic experiments <br>
