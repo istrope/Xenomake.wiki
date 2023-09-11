@@ -68,13 +68,15 @@ Select jobs to execute...
 
 ...............
 
-[Fri Sep  8 10:36:06 2023]
-rule all:
-    input: out/treated/final/human_counts.tsv.gz, out/treated/final/mouse_counts.tsv.gz, out/treated/final/human.hdf5, out/treated/final/mouse.hdf5, out/treated/final/human.h5ad, out/treated/final/mouse.h5ad, out/treated/qc/human_qc.png, out/treated/final/mouse_qc.png, out/treated/final/human_processed.h5ad, out/treated/final/mouse_processed.h5ad
-    jobid: 28
-    wildcards: OUTDIR=out, sample=treated
+[Fri Sep 8 10:47:41 2023]
+localrule all:
+    input: out/treated/final/treated_human_counts.tsv.gz, out/treated/final/treated_mouse_counts.tsv.gz, out/treated/final/treated_human.hdf5, out/treated/final/treated_mouse.hdf5, out/treated/final/treated_human.h5ad, out/treated/final/treated_mouse.hdf5, out/treated/final/treated_mouse.h5ad, out/treated/final/treated_human_processed.h5ad, out/treated/final/treated_mouse_processed.h5ad, out/treated/qc/human_qc.png
+    jobid: 0
     threads: 16
 
+[Fri Sep 8 14:37:01 2023]
+Finished job 0.
+29 of 29 steps (100%) done
 
 ```
 ## Output File Explanations
