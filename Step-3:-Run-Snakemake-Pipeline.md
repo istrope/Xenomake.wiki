@@ -66,15 +66,15 @@ Finished job 6.
 1 of 28 steps (4%) done
 Select jobs to execute...
 
+...............
+
 [Fri Sep  8 10:36:06 2023]
-rule STAR_Mouse:
-    input: out/treated/preprocess/unaligned_bc_umi_tagged.bam, species/mouse/star_index
-    output: out/treated/mapping/mouse_Aligned.out.bam
-    log: out/treated/mapping/mouse_Log.progress.out, out/treated/mapping/mouse_Log.out, out/treated/mapping/mouse_SJ.out.tab, out/treated/mapping/mouse_Log.final.out, out/treated/logs/mouse_TagGeneFunction.log
-    jobid: 5
+rule all:
+    input: out/treated/final/human_counts.tsv.gz, out/treated/final/mouse_counts.tsv.gz, out/treated/final/human.hdf5, out/treated/final/mouse.hdf5, out/treated/final/human.h5ad, out/treated/final/mouse.h5ad, out/treated/qc/human_qc.png, out/treated/final/mouse_qc.png, out/treated/final/human_processed.h5ad, out/treated/final/mouse_processed.h5ad
+    jobid: 28
     wildcards: OUTDIR=out, sample=treated
     threads: 16
-...
+
 
 ```
 ## Output File Explanations
