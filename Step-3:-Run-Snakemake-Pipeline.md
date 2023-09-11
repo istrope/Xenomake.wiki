@@ -23,7 +23,8 @@ note: species directory and config.yaml need to be created from previous steps <
 ```
 snakemake -s <source_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
-## Overview
+
+## Example Snakemake Standard Outs
 Below shows an example of the messages printed by Snakemake. Briefly, they give an overview of the jobs in line for execution, and print messages when a rule is being performed. This includes a few important features: <br> <br>
 
 1. Start time <br>
@@ -36,7 +37,6 @@ Below shows an example of the messages printed by Snakemake. Briefly, they give 
 
 Snakemake will also print any standard out messages from tools performed. We have saved some of these as log files for subsequent review
 
-## Example Snakemake Standard Outs
 ```
 Building DAG of jobs...
 Using shell: /usr/bin/bash
