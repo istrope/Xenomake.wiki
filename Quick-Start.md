@@ -30,8 +30,6 @@ python <reop_dir>/scripts/config.py \
 
 ## Run Snakemake Pipeline
 ```
-# Dry Run
-snakemake -s <repo_dir>/snakemake/main.smk -n --cores 8
 # Initialize Xenomake Pipeline (species dir and config.yaml need to be created)
 snakemake -s <repo_dir>/snakemake/main.smk --cores <n_threads> --keep-going
 ```
