@@ -1,5 +1,5 @@
 # Xenomake Overview
-[Description](https://github.com/istrope/Xenomake/Home)
+[Description](https://github.com/istrope/Xenomake/wiki)
 # Installation
 [Install Xenomake](https://github.com/istrope/Xenomake/wiki/Install-Xenomake)<br>
 [Download Genomes](https://github.com/istrope/Xenomake/wiki/Optional-Downloads#ncbi-genomes) <br>
