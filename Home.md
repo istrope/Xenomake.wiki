@@ -1,6 +1,6 @@
 # Xenomake
 Welcome to Xenomake! A Processing pipeline for Patient Derived Xenograft (PDX) Spatial Transcriptomics Datasets <br>
-![Xenomake Workflow]
+![Xenomake Workflow](https://github.com/istrope/Xenomake/blob/main/figures/Xenomake%20Workflow.pdf)
 ## Publication
 Xenomake: a pipeline for processing and sorting xenograft reads from spatial transcriptomic experiments <br>
 Benjamin S Strope, Katherine E Pendleton, William Z Bowie, Gloria V Echeverria, Qian Zhu <br>
