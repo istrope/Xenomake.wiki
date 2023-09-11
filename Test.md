@@ -8,7 +8,6 @@ Taken from: https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023
 ```
 wget https://github.com/istrope/Xenomake/tree/main/test/sub1.fq
 wget https://github.com/istrope/Xenomake/tree/main/test/sub2.fq
-
 ```
 ## Download Genomes
 ```
