@@ -6,7 +6,7 @@
 [Optional: Download Dropseq](https://github.com/istrope/Xenomake/wiki/Dropseq) <br>
 [Optional: Download Picard](https://github.com/istrope/Xenomake/wiki/Picard) <br> 
 
-# Xenomake Execution
+# Xenomake Documentation
 [Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start) <br>
 [Step 1: Species Setup](https://github.com/istrope/Xenomake/wiki/Step-1:-Species-Setup) <br>
 [Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Step-2:-Project-Configuration) <br>
