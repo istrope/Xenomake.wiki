@@ -6,16 +6,16 @@ species_parser.py links all inputs in a new directory structure that is then eas
 
 
 ### Required Flags: 
-**--mouse_ref:** Mouse Reference Assembly in fasta format<br>
-**--human_ref:** Human Reference Assembly in fasta format<br>
-**--mouse_annotation:** Mouse Genome Annotation File in gtf format<br>
-**--human_annotation:** Human Genome Annotation File in gtf format<br>
+- **--mouse_ref:** Mouse Reference Assembly in fasta format<br>
+- **--human_ref:** Human Reference Assembly in fasta format<br>
+- **--mouse_annotation:** Mouse Genome Annotation File in gtf format<br>
+- **--human_annotation:** Human Genome Annotation File in gtf format<br>
 ### Optional Flags:
 Including optional flags for indices will skip parts in the pipeline such as *STAR --runMode CreateIndex* and *xengsort index*<br>
 These two rules can be time costly and if these files are already generated, it doesn't need to be done again. <br> <br>
-**--human_index:** STAR index directory for human genome reference<br>
-**--mouse_index:** STAR index directory for mouse genome reference<br>
-**--xengsort_index:** Xengsort Index output to be used in xengsort classify step
+- **--human_index:** STAR index directory for human genome reference<br>
+- **--mouse_index:** STAR index directory for mouse genome reference<br>
+- **--xengsort_index:** Xengsort Index output to be used in xengsort classify step
 ### Command Line Implementation:
 ```
 # Print Help Function Call
