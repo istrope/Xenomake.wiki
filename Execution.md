@@ -1,5 +1,5 @@
 
-# Initialize Xenomake Project
+# Step 1: Species Setup
 
 ## Add Species Information:
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
