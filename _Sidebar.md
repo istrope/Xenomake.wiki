@@ -8,16 +8,10 @@
 
 # Xenomake Execution
 [Quickstart](https://github.com/istrope/Xenomake/wiki/Quick-Start) <br>
-[Step 1: Species Setup](https://github.com/istrope/Xenomake/wiki/Execution#initialize-xenomake-project) <br>
-[Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Execution#create-configuration-file) <br>
-[Step 3: Run Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Execution#run-snakemake-pipeline) <br>
-
-# Xenomake Outputs
-[Species Setup](https://github.com/istrope/Xenomake/wiki/Species-Output) <br>
-[Configuration](https://github.com/istrope/Xenomake/wiki/Config-Output) <br>
-[Pipeline Outputs](https://github.com/istrope/Xenomake/wiki/Pipeline-Output) <br>
-[QC Examples](https://github.com/istrope/Xenomake/wiki/QC) <br>
-[Snakemake Stdout](https://github.com/istrope/Xenomake/wiki/Snakemake-Out)
+[Step 1: Species Setup](https://github.com/istrope/Xenomake/wiki/Step-1:-Species-Setup) <br>
+[Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Step-2:-Project-Configuration) <br>
+[Step 3: Run Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Step-3:-Run-Snakemake-Pipeline) <br>
+[QC Examples](https://github.com/istrope/Xenomake/wiki/QC)
 
 # Example
 [Test Dataset](https://github.com/istrope/Xenomake/wiki/Test)
