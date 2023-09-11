@@ -11,5 +11,5 @@
 [Step 1: Species Setup](https://github.com/istrope/Xenomake/wiki/Step-1:-Species-Setup) <br>
 [Step 2: Project Configuration](https://github.com/istrope/Xenomake/wiki/Step-2:-Project-Configuration) <br>
 [Step 3: Run Snakemake Pipeline](https://github.com/istrope/Xenomake/wiki/Step-3:-Run-Snakemake-Pipeline) <br>
-[QC Examples](https://github.com/istrope/Xenomake/wiki/QC) <br>
+[QC](https://github.com/istrope/Xenomake/wiki/QC) <br>
 [Test Dataset](https://github.com/istrope/Xenomake/wiki/Test-Dataset)
