@@ -33,7 +33,7 @@ python <reop_dir>/scripts/species_parser.py \
 ```
 Check Output Structure: https://github.com/istrope/Xenomake/wiki/Species-Output
 
-## Create Configuration File:
+## Step 2: Project Configuration:
 This is a **REQUIRED** step to initialize your implementation of the xenomake pipeline
 ### Description
 config.py generates a .yaml file that is referenced by snakemake that defines locations of inputs, dependencies,
