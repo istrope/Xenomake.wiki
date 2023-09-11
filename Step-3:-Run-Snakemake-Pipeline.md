@@ -36,7 +36,7 @@ Below shows an example of the messages printed by Snakemake. Briefly, they give 
 
 Snakemake will also print any standard out messages from tools performed. We have saved some of these as log files for subsequent review
 
-## Example Output
+## Example Snakemake Standard Outs
 ```
 Building DAG of jobs...
 Using shell: /usr/bin/bash
